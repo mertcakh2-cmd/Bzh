@@ -1,0 +1,21 @@
+
+// BZH Hello World
+
+let name = "World"
+let version = 0.1
+
+print("Hello, " + name)
+print("Welcome to BZH!")
+print("Version:")
+print(version)
+
+// Arithmetic
+let result = 10 + 20 * 2
+
+print("Calculation:")
+print(result)
+
+// Comparisons
+let isReady = result == 50
+
+print(isReady)
